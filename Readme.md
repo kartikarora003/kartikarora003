@@ -1,19 +1,24 @@
-# Hi, I'm Kartik 👋
+# Kartik Arora
 
-Welcome to my GitHub profile!
+**Software Developer** · Computer Science, Okanagan College · Open to new opportunities
 
-I'm a developer who enjoys building useful, clean, and efficient applications.  
-Always learning, experimenting, and improving.
+I build practical, well-structured applications, from websites for local businesses to mobile games and team tools. I care about clean code, clear UX, and shipping things that work.
 
-## 🚀 About Me
-- Passionate about software development  
-- Interested in full-stack, backend, and problem-solving  
-- Currently working on personal projects and sharpening my skills  
+---
 
-## 📌 Goals
-- Become a better developer every day  
-- Explore new technologies  
-- Build impactful projects  
+## 📂 Featured Projects
 
-## 📬 Contact
-More details coming soon.
+| Project | Description |
+|---|---|
+| [East Side Liquor Store](https://github.com/kartikarora003/East-Side-Liquor-Store) | Website for a local liquor store |
+| [Packing House Liquor Store](https://github.com/kartikarora003/PACKING-HOUSE-LIQUOR-STORE) | Website for a local liquor store |
+| [Trading](https://github.com/kartikarora003/trading) | Trading project |
+| [iOS Game](https://github.com/kartikarora003/IOS-GAME) | Mobile game built for iOS |
+| [Peer Evaluation](https://github.com/kartikarora003/peer-evaluation) | Tool for students to evaluate teammates on group projects |
+| [Automated Appointment Scheduling](https://github.com/AustinFortin/AutomatedAppointmentSchedulingTool) | Team project: automated appointment scheduling system |
+
+---
+
+## 📫 Get in Touch
+
+Feel free to reach out through GitHub or check out my repositories above.
